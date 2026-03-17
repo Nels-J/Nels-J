@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 - **Outils** : Git, GitHub, GitLab, BitBucket, Jira, ...
 - **Autres** : Notions sur les méthodologies Waterfall, Cycles en V, et principalement Agile (Scrum). 
 
-![Compétences](https://skillicons.dev/icons?i=py,django,sqlite,ubuntu,git,github,gitlab,bitbucket,pycharm,vscode,wordpress,raspberrypi) <!-- Badges via skillicons.dev -->
+![Compétences](https://skillicons.dev/icons?i=py,django,sqlite,ubuntu,git,github,gitlab,bitbucket,pycharm,vscode,wordpress,raspberrypi,bash) <!-- Badges via skillicons.dev -->
 
 ## 🔥 Projets phares
 - **[Nom Projet 1](lien)** : [Description courte +⭐ si stars].
