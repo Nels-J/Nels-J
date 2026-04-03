@@ -1,23 +1,10 @@
-## Hi there 👋
+## Bonjour, Olà, Hi there 👋
 
-<!--
-**Nels-J/Nels-J** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!--**Nels-J/Nels-J** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.-->
 
 <div align="center">
 
-# Bonjour ! 👋 Je suis [Votre Nom]
+# Bonjour, je suis Nelson
 
 ![Votre photo ou GIF](lien-vers-votre-image.png) <!-- Ajoutez une image de profil ou badge -->
 
@@ -32,18 +19,16 @@ Here are some ideas to get you started:
 - **Outils** : Git, GitHub, GitLab, BitBucket, Jira, ...
 - **Autres** : Notions sur les méthodologies Waterfall, Cycles en V, et principalement Agile (Scrum). 
 
-![Compétences](https://skillicons.dev/icons?i=py,django,sqlite,ubuntu,git,github,gitlab,bitbucket,pycharm,vscode,wordpress,raspberrypi,bash) <!-- Badges via skillicons.dev -->
-
 ## 🔥 Projets phares
 - **[Nom Projet 1](lien)** : [Description courte +⭐ si stars].
 - **[Nom Projet 2](lien)** : [Description].
 - **[Nom Projet 3](lien)** : [Description].
 
 ## 📫 Contact
-- ✉️ Email : [votre@email.com]
-- 💼 LinkedIn : [lien]
+- ✉️ Email : nelson.jesus_dev@proton.me
+- 💼 LinkedIn : www.linkedin.com/in/nelson-jesus
 - 🌐 Site : [lien portfolio]
 
-**🚀 Actuellement : [Votre job ou ce que vous cherchez, ex. "Open aux opportunités remote"].**
+**🚀 Actuellement : En formation développeur python web et applications en alternance au titre d'une reconversion pro.**
 
 [![Footer](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](https://www.markdownguide.org/)
